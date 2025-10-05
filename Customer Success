@@ -1,0 +1,73 @@
+<html>
+<head>
+<title>Customer Success</title>
+<style>
+body {
+    background-color: #F2E5B3;
+    font-family: Georgia;
+}
+h1 {
+    font-family: "Brush Script MT";
+    color: red;
+}
+.panel {
+    background-color: #FFB6C1;
+}
+</style>
+</head>
+<body>
+
+<table border="1" width="100%">
+<tr>
+<td colspan="2"><h1>Customer Success</h1></td>
+</tr>
+<tr>
+<td width="20%" valign="top" class="panel">
+Hyperlinks:<br>
+<a href="history.html">Company History</a><br>
+<a href="products.html">Products</a><br>
+<a href="services.html">Services</a>
+</td>
+<td valign="top">
+
+<img src="https://via.placeholder.com/300x200?text=Books" alt="Books Image">
+
+<p><b>Bold text example.</b> <u>Underlined text example.</u> <i>Italic text example.</i></p>
+
+<p style="color:blue; font-size:12pt;">This is blue text in 12pt font.</p>
+<p style="color:green; font-size:14pt; font-family:Arial;">This is green text in 14pt font with Arial style.</p>
+
+<p>External link: <a href="https://www.amazon.com/books" target="_blank">Amazon Books</a></p>
+
+<p>Contact me: <a href="mailto:fake@email.com">Send Email</a></p>
+
+<p>Download our brochure: <a href="brochure.pdf" download>Download Brochure</a></p>
+
+<h2>Customer Stories</h2>
+
+<p style="font-size:16pt;">Story 1: "Oh wow, Logos made my silly story about cats into a real book! Now everyone loves it!" - Happy Cat Lover</p>
+
+<p style="font-size:14pt; color:purple;">Story 2: "Thanks to Logos, my cookbook is flying off the shelves. Who knew recipes for toast could be so popular?" - Toasty Chef</p>
+
+<p>Ordered list of success steps:</p>
+<ol>
+<li>Submit your manuscript.</li>
+<li>We edit it.</li>
+<li>Publish and celebrate!</li>
+</ol>
+
+<p>Unordered list of customer quotes:</p>
+<ul>
+<li>"Best publishing ever!"</li>
+<li>"Super easy and fun."</li>
+<li>"My book is a hit!"</li>
+</ul>
+
+</td>
+</tr>
+</table>
+
+<p>Last modified: <script>document.write(document.lastModified);</script></p>
+
+</body>
+</html>
